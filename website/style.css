@@ -1,0 +1,24 @@
+body {font-family: 'Poppins', sans-serif;margin: 0;padding: 0;background-color: #f4f7fc;color: #333;}
+header {background-color: #004aad;color: #fff;text-align: center;padding: 15px 0;position: sticky;top: 0;}
+nav a {color: #fff;margin: 0 15px;text-decoration: none;font-weight: 500;transition: color 0.3s;}
+nav a:hover {color: #ffcc00;}
+.hero {background: linear-gradient(to right, #004aad, #007bff);color: white;padding: 60px 20px;border-radius: 0 0 30px 30px;}
+.hero .btn {display: inline-block;margin-top: 20px;background: #ffcc00;color: #004aad;padding: 10px 25px;border-radius: 25px;text-decoration: none;font-weight: bold;transition: background 0.3s;}
+.hero .btn:hover {background: #fff;}
+.features, .gallery {display: flex;flex-wrap: wrap;justify-content: center;gap: 25px;margin: 40px 20px;}
+.card {background-color: white;border-radius: 15px;box-shadow: 0 4px 10px rgba(0,0,0,0.1);width: 280px;text-align: center;padding: 15px;transition: transform 0.3s, box-shadow 0.3s;}
+.card:hover {transform: translateY(-10px);box-shadow: 0 8px 20px rgba(0,0,0,0.2);}
+.card img {width: 100%;border-radius: 10px;height: 180px;object-fit: cover;}
+.innovation-list {margin: 40px auto;width: 90%;max-width: 800px;}
+.innovation {background: white;border-left: 5px solid #004aad;margin-bottom: 20px;padding: 15px;border-radius: 10px;transition: background 0.3s;}
+.innovation:hover {background: #e6f0ff;}
+.about {display: flex;flex-wrap: wrap;align-items: center;justify-content: center;margin: 40px;gap: 30px;}
+.about img {width: 350px;border-radius: 15px;box-shadow: 0 4px 10px rgba(0,0,0,0.2);}
+footer {background-color: #004aad;color: white;text-align: center;padding: 15px;margin-top: 40px;}
+.contact-section {text-align: center;padding: 40px 20px;}
+.contact-form {background-color: white;width: 90%;max-width: 500px;margin: 30px auto;padding: 25px;border-radius: 15px;box-shadow: 0 4px 10px rgba(0,0,0,0.1);text-align: left;}
+.contact-form label {display: block;margin-bottom: 8px;font-weight: 600;color: #004aad;}
+.contact-form input, .contact-form textarea {width: 100%;padding: 10px;margin-bottom: 15px;border: 1px solid #ccc;border-radius: 8px;font-family: inherit;font-size: 15px;}
+.contact-form button {width: 100%;background-color: #004aad;color: white;padding: 12px;font-size: 16px;font-weight: bold;border: none;border-radius: 8px;cursor: pointer;transition: background 0.3s;}
+.contact-form button:hover {background-color: #003380;}
+@media (max-width: 768px) {.features, .gallery {flex-direction: column;align-items: center;}.about {flex-direction: column;}}
